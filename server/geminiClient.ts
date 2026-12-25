@@ -10,7 +10,7 @@ import type {
   TraineeQuestionnaire,
 } from '../shared/types.ts';
 
-export const GEMINI_PLANNER_MODEL = 'gemini-3.5-flash-lite';
+export const GEMINI_PLANNER_MODEL = 'gemini-helium';
 
 export class GeminiPlannerError extends Error {
   readonly code: string;
